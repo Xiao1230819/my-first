@@ -6,6 +6,8 @@
 a.out
 
 # Editor / OS
+.vscode/
+.clangd
 .vs/
 *.pdb
 *.ilk
