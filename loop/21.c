@@ -11,6 +11,6 @@ int main()
 	scanf("%d",&n);
 	for(i=1;i<=n;i++){
 		sum =sum+ 1.0/i;
-	}printf("前%d项求和为%f",n,sum);
+	} printf("前%d项和为%f\n", n, sum);
 	return 0;
 }
